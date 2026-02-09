@@ -83,21 +83,4 @@ class OnlineSalesRegisterCollector:
         else:
             return f'+7{telephone_number}'
 
-    # @staticmethod
-    # def
 
-
-sale = OnlineSalesRegisterCollector()
-sale.add_item_to_cheque('чипсы')
-sale.add_item_to_cheque('кола')
-sale.add_item_to_cheque('кефир')
-sale.add_item_to_cheque('печенье')
-print(sale.name_items)
-print(sale.number_items)
-sale.delete_item_from_check('чипсы')
-print(sale.name_items)
-print(sale.number_items)
-print(sale.check_amount())
-print(sale.twenty_percent_tax_calculation())
-print(sale.ten_percent_tax_calculation())
-print(OnlineSalesRegisterCollector.get_telephone_number(2343234565))
